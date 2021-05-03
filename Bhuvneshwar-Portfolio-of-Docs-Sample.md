@@ -5,4 +5,6 @@ here is my documentation.
 ---|---|---
 |ram|shyam|sohn|
 
+![this is my image](https://github.com/Bhuvi08/tech-docs/blob/main/Capture.JPG)
+
 
